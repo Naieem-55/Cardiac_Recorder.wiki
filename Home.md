@@ -32,7 +32,7 @@
 # Project Demonstration
 <ul>
 <li>
-<a href="https://youtu.be/QtGEqkUomdM">UML Class Diagram</a>
+<a href="https://youtu.be/QtGEqkUomdM">FInal Project Demonstration</a>
 </li>
 </ul>
 
