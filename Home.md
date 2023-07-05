@@ -24,3 +24,6 @@
 <li>
 <a href="https://github.com/Naieem-55/Cardiac_Recorder/blob/main/UML%20Class%20Diagram/UML.jpg">UML Class Diagram</a>
 </li>
+<li>
+<a href="https://github.com/Naieem-55/Cardiac_Recorder/blob/main/UML%20Class%20Diagram/UML.jpg">UML Class Diagram</a>
+</li>
