@@ -1,4 +1,4 @@
-## Welcome to the Cardiac_Recorder wiki!
+# Welcome to the Cardiac_Recorder wiki!
 
 <table>
   <tr>
@@ -19,4 +19,6 @@
   </tr>
 </table>
 
-
+# Links
+<hr>
+<a href="https://github.com/Naieem-55/Cardiac_Recorder/blob/main/UML%20Class%20Diagram/UML.jpg">UML Class Diagram</a>
