@@ -14,7 +14,7 @@ Welcome to the Cardiac_Recorder wiki!
     <td>Roll : 1907044</td>
   </tr>
   <tr>
-    <td>[https://github.com/Naieem-55 Naieem]</td>
+    <td>"Github Profile: "<a herf="https://github.com/Naieem-55">Naieem</a></td>
     <td>Github Profile : <a herf="https://github.com/Fahim-Abrar-Al-Wasi">Wasi</a></td>
   </tr>
 </table>
