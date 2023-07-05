@@ -1,4 +1,4 @@
-Welcome to the Cardiac_Recorder wiki!
+## Welcome to the Cardiac_Recorder wiki!
 
 <table>
   <tr>
