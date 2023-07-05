@@ -3,7 +3,7 @@ Welcome to the Cardiac_Recorder wiki!
 <table>
   <tr>
     <td><img src="https://avatars.githubusercontent.com/u/60366614?v=4" width="400px" height="400px"></td>
-    <td><img src="https://avatars.githubusercontent.com/u/69342375?s=400&u=83359dfa981b0c0f6de1a320c501df031ec8e47c&v=4" width="400px" height="400px"></td>
+    <td><img src="https://avatars.githubusercontent.com/u/69342375?s=400&u=db037ae6b9913093c0f144fd1e1298942d7f9bc9&v=4" width="400px" height="400px"></td>
   </tr>
   <tr>
     <td>Md. Naieem Islam</td>
