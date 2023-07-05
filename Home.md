@@ -25,7 +25,7 @@
 <a href="https://github.com/Naieem-55/Cardiac_Recorder/blob/main/UML%20Class%20Diagram/UML.jpg">UML Class Diagram</a>
 </li>
 <li>
-<a href="https://github.com/Naieem-55/Cardiac_Recorder/blob/main/UML%20Class%20Diagram/UML.jpg">UML Class Diagram</a>
+<a href="https://naieem-55.github.io/Cardiac_Recorder/com/example/cardiac_recorder/package-summary.html">Javadoc</a>
 </li>
 </ul>
 
