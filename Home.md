@@ -1,6 +1,6 @@
 Welcome to the Cardiac_Recorder wiki!
 <div>
 <div>
-![](https://avatars.githubusercontent.com/u/60366614?v=4)
+<img src="https://avatars.githubusercontent.com/u/60366614?v=4">
 </div>
 </div>
