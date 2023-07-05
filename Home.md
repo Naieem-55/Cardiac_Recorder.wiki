@@ -32,13 +32,13 @@
 # Project Demonstration
 <ul>
 <li>
-<a href="https://github.com/Naieem-55/Cardiac_Recorder/blob/main/UML%20Class%20Diagram/UML.jpg">UML Class Diagram</a>
+<a href="https://youtu.be/QtGEqkUomdM">UML Class Diagram</a>
 </li>
 </ul>
 
 # Unit Test & UI Test Demostration
 <ul>
 <li>
-<a href="https://github.com/Naieem-55/Cardiac_Recorder/blob/main/UML%20Class%20Diagram/UML.jpg">UML Class Diagram</a>
+<a href="https://github.com/Naieem-55/Cardiac_Recorder/blob/main/UML%20Class%20Diagram/UML.jpg">FInal Project Demonstration</a>
 </li>
 </ul>
