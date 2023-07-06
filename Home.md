@@ -35,7 +35,7 @@
 # Project Demonstration
 <ul>
 <li>
-<a href="https://youtu.be/QtGEqkUomdM">FInal Project Demonstration</a>
+<a href="https://youtu.be/QtGEqkUomdM">Final Project Demonstration</a>
 </li>
 </ul>
 
