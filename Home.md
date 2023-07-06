@@ -27,6 +27,9 @@
 <li>
 <a href="https://naieem-55.github.io/Cardiac_Recorder/com/example/cardiac_recorder/package-summary.html">Javadoc</a>
 </li>
+<li>
+<a href="https://github.com/users/Naieem-55/projects/1">Task Distribution</a>
+</li>
 </ul>
 
 # Project Demonstration
